@@ -1,6 +1,6 @@
 import os
 
-LINE = "Are you a software update? I would like to install myself in your evening, restart your plans, and remove incompatible partners."
+LINE = "I analysed 40,000 pickup lines and chose this one statistically: hello, fellow human, your face symmetry pleases my sensors greatly."
 
 
 def main():
